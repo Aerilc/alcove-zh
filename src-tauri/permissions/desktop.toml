@@ -1,0 +1,194 @@
+[[permission]]
+identifier = "allow-attach-to-desktop"
+description = "Pin Alcove to the Windows desktop layer"
+commands.allow = ["attach_to_desktop"]
+
+[[permission]]
+identifier = "allow-detach-from-desktop"
+description = "Restore Explorer icons and show Alcove as a window"
+commands.allow = ["detach_from_desktop"]
+
+[[permission]]
+identifier = "allow-desktop-attached"
+description = "Read whether Alcove is pinned to the desktop"
+commands.allow = ["desktop_attached", "prewarm_auxiliary", "window_visible"]
+
+[[permission]]
+identifier = "allow-list-desktop-icons"
+description = "Read files and icons from the Windows Desktop folder"
+commands.allow = ["list_desktop_icons"]
+
+[[permission]]
+identifier = "allow-list-folder-icons"
+description = "Read files and icons from a chosen folder"
+commands.allow = ["list_folder_icons"]
+
+[[permission]]
+identifier = "allow-shell-icon"
+description = "Read the Windows icon for a system launcher target"
+commands.allow = ["shell_icon"]
+
+[[permission]]
+identifier = "allow-thumbnail"
+description = "Read a document's own thumbnail for the preview card"
+commands.allow = ["thumbnail"]
+
+[[permission]]
+identifier = "allow-list-known-folders"
+description = "List Windows known folders such as Downloads"
+commands.allow = ["list_known_folders"]
+
+[[permission]]
+identifier = "allow-pick-folder"
+description = "Open a folder picker"
+commands.allow = ["pick_folder"]
+
+[[permission]]
+identifier = "allow-open-desktop-item"
+description = "Open a Desktop file with its default app"
+commands.allow = ["open_desktop_item"]
+
+[[permission]]
+identifier = "allow-search-folders"
+description = "Walk drawer folders for launcher results"
+commands.allow = ["search_folders", "cancel_search", "start_search_session"]
+
+[[permission]]
+identifier = "allow-reveal-desktop-item"
+description = "Show a file in Explorer"
+commands.allow = ["reveal_desktop_item"]
+
+[[permission]]
+identifier = "allow-recycle-bin"
+description = "Read the Recycle Bin name and icon"
+commands.allow = ["recycle_bin"]
+
+[[permission]]
+identifier = "allow-show-recycle-bin-menu"
+description = "Show the Windows Recycle Bin context menu"
+commands.allow = ["show_recycle_bin_menu"]
+
+[[permission]]
+identifier = "allow-empty-recycle-bin"
+description = "Empty the Windows Recycle Bin"
+commands.allow = ["empty_recycle_bin"]
+
+[[permission]]
+identifier = "allow-recycle-bin-properties"
+description = "Open Recycle Bin properties"
+commands.allow = ["recycle_bin_properties"]
+
+[[permission]]
+identifier = "allow-paste-into-folder"
+description = "Paste clipboard files onto the Desktop or into a folder"
+commands.allow = ["paste_into_folder"]
+
+[[permission]]
+identifier = "allow-recycle-desktop-items"
+description = "Send Desktop files to the Recycle Bin"
+commands.allow = ["recycle_desktop_items"]
+
+[[permission]]
+identifier = "allow-desktop-background"
+description = "Read the Windows desktop wallpaper and background color"
+commands.allow = ["desktop_background"]
+
+[[permission]]
+identifier = "allow-pick-wallpaper"
+description = "Open a picture picker for the desktop wallpaper"
+commands.allow = ["pick_wallpaper"]
+
+[[permission]]
+identifier = "allow-set-wallpaper"
+description = "Set the Windows desktop wallpaper to a picture"
+commands.allow = ["set_wallpaper"]
+
+[[permission]]
+identifier = "allow-set-wallpaper-color"
+description = "Clear the wallpaper and set a plain desktop background colour"
+commands.allow = ["set_wallpaper_color"]
+
+[[permission]]
+identifier = "allow-set-windows-taskbar-hidden"
+description = "Toggle Windows taskbar auto-hide"
+commands.allow = ["set_windows_taskbar_hidden"]
+
+[[permission]]
+identifier = "allow-windows-taskbar-hidden"
+description = "Read whether the Windows taskbar is auto-hidden"
+commands.allow = ["windows_taskbar_hidden"]
+
+[[permission]]
+identifier = "allow-list-running-windows"
+description = "List open application windows for the taskbar"
+commands.allow = ["list_running_windows"]
+
+[[permission]]
+identifier = "allow-activate-window"
+description = "Focus or restore another application window"
+commands.allow = ["activate_window"]
+
+[[permission]]
+identifier = "allow-focus-desktop"
+description = "Bring the Alcove desktop window to the front"
+commands.allow = ["focus_desktop"]
+
+[[permission]]
+identifier = "allow-show-search-window"
+description = "Show the always-on-top icon search overlay"
+commands.allow = ["show_search_window"]
+
+[[permission]]
+identifier = "allow-hide-search-window"
+description = "Hide the icon search overlay"
+commands.allow = ["hide_search_window"]
+
+[[permission]]
+identifier = "allow-autostart-enabled"
+description = "Read whether Alcove starts when this user signs in"
+commands.allow = ["autostart_enabled"]
+
+[[permission]]
+identifier = "allow-set-autostart"
+description = "Turn sign-in startup on or off"
+commands.allow = ["set_autostart"]
+
+[[permission]]
+identifier = "allow-this-desk"
+description = "Read which monitor this Alcove window covers"
+commands.allow = ["this_desk"]
+
+[[permission]]
+identifier = "allow-list-desks"
+description = "List connected monitors for drawer assignment"
+commands.allow = ["list_desks"]
+
+[[permission]]
+identifier = "allow-desk-hit"
+description = "Hit-test which Alcove desk is under the cursor"
+commands.allow = ["desk_hit"]
+
+[[permission]]
+identifier = "allow-desktop-revision"
+description = "Read the counter that moves when the Desktop folder changes"
+commands.allow = ["desktop_revision"]
+
+[[permission]]
+identifier = "allow-load-desktop-state"
+description = "Read the saved Alcove layout from AppData"
+commands.allow = ["load_desktop_state"]
+
+[[permission]]
+identifier = "allow-save-desktop-state"
+description = "Write the Alcove layout to AppData"
+commands.allow = ["save_desktop_state"]
+
+[[permission]]
+identifier = "allow-update-available"
+description = "Check the release feed for a newer Alcove"
+commands.allow = ["update_available"]
+
+[[permission]]
+identifier = "allow-install-update"
+description = "Download and run the Alcove update installer"
+commands.allow = ["install_update"]
